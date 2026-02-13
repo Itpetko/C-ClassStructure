@@ -1,0 +1,14 @@
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\bin\Debug\net8.0\MyFirstClass.exe
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\bin\Debug\net8.0\MyFirstClass.deps.json
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\bin\Debug\net8.0\MyFirstClass.runtimeconfig.json
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\bin\Debug\net8.0\MyFirstClass.dll
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\bin\Debug\net8.0\MyFirstClass.pdb
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\MyFirstClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\MyFirstClass.AssemblyInfoInputs.cache
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\MyFirstClass.AssemblyInfo.cs
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\MyFirstClass.csproj.CoreCompileInputs.cache
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\MyFirstClass.dll
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\refint\MyFirstClass.dll
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\MyFirstClass.pdb
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\MyFirstClass.genruntimeconfig.cache
+C:\Users\PC-02\Desktop\9 klass oop\MyFirstClass\MyFirstClass\obj\Debug\net8.0\ref\MyFirstClass.dll
